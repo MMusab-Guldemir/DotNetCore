@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NoPropertiesExcpetion.cs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1642f61b903cbf21d58d067128ab1741ad51420b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2fc6cf4847d9a9cf67c80d2c8e7f4fc424e6bfff")]
 [assembly: System.Reflection.AssemblyProductAttribute("NoPropertiesExcpetion.cs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NoPropertiesExcpetion.cs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
