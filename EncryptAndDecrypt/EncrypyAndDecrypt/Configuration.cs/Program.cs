@@ -15,7 +15,7 @@
             DerivationIterations = derivationIterations;
         }
 
-        public static Configuration Standart = new Configuration(defaultPassPhrase, defaultKeySize, defaultBlockSize, defaultDerivationIterations);
+        public static Configuration Standart = new Configuration(defaultPassPhrase, defaultKeySize, defaultBlockSize, defaultDerivationIterations); 
         public static Configuration WithPassword(string passPhrase)
         {
             Configuration configuration = Standart;
